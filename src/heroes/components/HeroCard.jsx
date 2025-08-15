@@ -7,7 +7,7 @@ const CharacterByHero = ({ alter_ego, characters }) => {
 
 export const HeroCard = ({id, superhero, publisher, alter_ego, first_appearance, characters}) => {
 
-    const heroImgURL = `/assets/heroes/${id}.jpg`
+    const heroImgURL = `./heroes/${id}.jpg`
     const navigate = useNavigate();
 
     const handleToHeroCard = () => {
